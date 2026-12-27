@@ -1074,7 +1074,7 @@ def main():
         return
 
     var_num = get_variant_number(k)
-    var_num = 8
+    #var_num = 8
     print(f"Ваш номер варианта: {var_num}")
 
     if var_num not in table_data:
